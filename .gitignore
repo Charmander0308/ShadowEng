@@ -1,0 +1,6 @@
+.idea/
+*.iml
+.claude/
+.env
+.env.example
+logs/
